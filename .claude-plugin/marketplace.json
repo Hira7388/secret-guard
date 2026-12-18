@@ -1,0 +1,13 @@
+{
+  "name": "secret-guard",
+  "owner": {
+    "name": "Hira7388"
+  },
+  "plugins": [
+    {
+      "name": "secret-guard",
+      "source": "./",
+      "description": "PreToolUse hook that blocks API tokens/keys from being written and .env/key files from being committed."
+    }
+  ]
+}

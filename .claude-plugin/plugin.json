@@ -1,0 +1,9 @@
+{
+  "name": "secret-guard",
+  "description": "PreToolUse hook that blocks API tokens/keys from being written and .env/key files from being committed.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Hira7388"
+  },
+  "license": "MIT"
+}
